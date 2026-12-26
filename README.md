@@ -29,52 +29,61 @@
 <br><br>
 ## Technology I used
 
-**1. Frontend**
+**1. SAP ABAP**
 
-<div>
-  <div>
-  <img src ="https://img.icons8.com/arcade/64/null/html-5.png" alt="HTML5 logo" width="4%" title='HTML5'/>
-  <img src ="https://img.icons8.com/color/48/null/css3.png" alt="CSS3 logo" width="4%" title='CSS3'/>
-  <img src ="https://img.icons8.com/color/48/null/bootstrap.png" alt="Bootstrap logo" width="4%" title='Bootstrap'/>
-  <img src ="https://img.icons8.com/color/48/null/javascript--v1.png" alt="JavaScript logo" width="4%" title='JavaScript'/>
-  <img src ="https://img.icons8.com/ios-filled/50/null/jsp.png" alt="ES6 logo" width="4%" title='Java Scripting Preprocessor'/>
-  <img src ="https://simpleicons.org/icons/axios.svg" width="4%" title='Axios'/>
-  <img src ="https://images-cdn.openxcell.com/wp-content/uploads/2024/07/25085005/reactjs-inner.svg" width="4%" title='Reactjs'/>
-  <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlFpVfSL1MQk3iUo9XKqBNgeUcxIxqtlfZcg&s" width="4%" title='SAPUI5'/>
-  
-  <div> 
-<div>
+![ABAP Cloud](https://img.shields.io/badge/ABAP%20Cloud-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![RAP](https://img.shields.io/badge/RAP-0A6ED1?style=flat-square)
+![CDS Views](https://img.shields.io/badge/CDS%20Views-0A6ED1?style=flat-square)
+![EML](https://img.shields.io/badge/EML-0A6ED1?style=flat-square)
+![bgPF](https://img.shields.io/badge/bgPF-0A6ED1?style=flat-square)
+![ABAP OO](https://img.shields.io/badge/ABAP%20OO-354A5F?style=flat-square)
+![ALV Reports](https://img.shields.io/badge/ALV%20Reports-354A5F?style=flat-square)
+![BAPI](https://img.shields.io/badge/BAPI-354A5F?style=flat-square)
+![BAdI / User Exit](https://img.shields.io/badge/BAdI%20%2F%20User%20Exit-354A5F?style=flat-square)
+![Smartforms](https://img.shields.io/badge/Smartforms-354A5F?style=flat-square)
+![SVF Forms](https://img.shields.io/badge/SVF%20Forms-354A5F?style=flat-square)
+![ST05 / Parallel Processing](https://img.shields.io/badge/ST05%20%2F%20Parallel%20Processing-354A5F?style=flat-square)
 
-**2. Backend** 
+**2. SAP Fiori and integration**
 
-  <div>
-  <img src ="https://itphutran.com/wp-content/uploads/2017/05/V%C3%AD-d%E1%BB%A5-v%E1%BB%81-Servlet.png" alt="CSS3 logo" width="4%" title='JSP/Servlet'/>
-    <img src ="https://cdn.bap-software.net/2024/01/03211643/How-is-AI-applied-to-Java-programming-e1704266486769.jpg" alt="Java" width="4%" title='Java'/>
-    <img src ="https://cdn.bap-software.net/2024/08/26213247/spring.jpg" alt="Spring boot" width="4%" title='Spring boot'/>
-    <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzeu6AFOYoIPrn_BI32C1dGhgm9GlkfZboQQ&s" alt="SAP ABAP" width="4%" title='SAP ABAP'/>
-  <div> 
+![SAP Fiori Elements](https://img.shields.io/badge/SAP%20Fiori%20Elements-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAPUI5](https://img.shields.io/badge/SAPUI5-E8743B?style=flat-square)
+![OData V2 / V4](https://img.shields.io/badge/OData%20V2%20%2F%20V4-0A6ED1?style=flat-square)
+![REST / JSON](https://img.shields.io/badge/REST%20%2F%20JSON-354A5F?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-**3. Database**
+**3. SAP platforms**
 
-  <div>
-  <img src ="https://img.icons8.com/color/48/null/microsoft-sql-server.png" alt="HTML5 logo" width="4%" title='Microsoft SQL Server'/>
-    <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB0d5Ky1cY2dZfjxbjNBjQAM1D5v1x4Ncx_Q&s" alt="SAP S4/HANA" width="4%" title='SAP S4/HANA'/>
-  <div> 
+![SAP S/4HANA Cloud Public Edition](https://img.shields.io/badge/SAP%20S%2F4HANA%20Cloud%20Public%20Edition-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAP S/4HANA On-Premise](https://img.shields.io/badge/SAP%20S%2F4HANA%20On--Premise-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAP ECC](https://img.shields.io/badge/SAP%20ECC-354A5F?style=flat-square&logo=sap&logoColor=white)
 
-**4. IDE/Tool**
+**4. Web and Java**
 
-<div>
-  <img src ="https://img.icons8.com/windows/32/null/netbeans.png" alt="HTML5 logo" width="4%" title='NetBeans'/>
-  <img src ="https://img.icons8.com/fluency/48/null/figma.png" alt="CSS3 logo" width="4%" title='Figma'/>
-  <img src ="https://img.icons8.com/color/48/null/tomcat.png" width="4%" title='Tomcat'/>
-  <img src ="https://img.icons8.com/ios-filled/50/null/github.png" width="4%" title='Github'/>
-  <img src ="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:quality(100)/2022_5_31_637896077154349058_visual-studio-code-jpg.jpg" width="4%" title='Visual Studio Code'/>
-  <img src ="https://www.helenjoscott.com/wp-content/uploads/2020/09/1200px-IntelliJ_IDEA_Logo.png" width="4%" title='Intelij'/>
-  <img src ="https://img.icons8.com/fluency/48/null/java-coffee-cup-logo.png" width="4%" title='Eclipse'/>
-  <img src ="https://media.licdn.com/dms/image/v2/D5612AQEYTdpJXv-2uA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1706122304083?e=2147483647&v=beta&t=mL26U7N1l0zmbNmNbAMAUFfyIZy5xxEz726-PLuJqns" width="4%" title='SAP GUI'/>
-<div>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![JSP / Servlet](https://img.shields.io/badge/JSP%20%2F%20Servlet-5382A1?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
 
+**5. Database**
 
+![SAP HANA](https://img.shields.io/badge/SAP%20HANA-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square)
 
+**6. Tools**
 
-
+![Eclipse ADT](https://img.shields.io/badge/Eclipse%20ADT-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
+![SAP GUI](https://img.shields.io/badge/SAP%20GUI-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![SAP Business Application Studio](https://img.shields.io/badge/SAP%20Business%20Application%20Studio-0A6ED1?style=flat-square&logo=sap&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white)
+![Tomcat](https://img.shields.io/badge/Tomcat-B8860B?style=flat-square&logo=apachetomcat&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
