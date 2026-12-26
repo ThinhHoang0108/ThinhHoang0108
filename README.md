@@ -44,7 +44,6 @@
 ![BAdI / User Exit](https://img.shields.io/badge/BAdI%20%2F%20User%20Exit-354A5F?style=flat-square)
 ![Smartforms](https://img.shields.io/badge/Smartforms-354A5F?style=flat-square)
 ![SVF Forms](https://img.shields.io/badge/SVF%20Forms-354A5F?style=flat-square)
-![ST05 / Parallel Processing](https://img.shields.io/badge/ST05%20%2F%20Parallel%20Processing-354A5F?style=flat-square)
 
 **2. SAP Fiori and integration**
 
