@@ -4,8 +4,10 @@
 </div>
 
 <div align="center">
-  <img  src="https://github.com/ThinhHoang0108/Thinh/blob/output/github-contribution-grid-snake.svg"
-       alt="snake" /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThinhHoang0108/ThinhHoang0108/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ThinhHoang0108/ThinhHoang0108/output/github-contribution-grid-snake.svg" alt="Snake eating my GitHub contributions">
+  </picture>
 </div>
 
 ## <picture><img src = "https://thumbs.gfycat.com/AngelicConcreteHypsilophodon.webp" width = 50px></picture> **About me**
